@@ -73,9 +73,9 @@ function(ex_plugin target product code desc sources midiOut)
     endif()
     juce_add_plugin(${target}
         VERSION ${PROJECT_VERSION}
-        COMPANY_NAME "FreakiePie"
+        COMPANY_NAME "ex-gf"
         COMPANY_WEBSITE "https://github.com/femifleming/ex-gf"
-        BUNDLE_ID "com.freakiepie.${target}"
+        BUNDLE_ID "com.ex-gf.${target}"
         PLUGIN_MANUFACTURER_CODE Frkp
         PLUGIN_CODE ${code}
         FORMATS ${EX_FORMATS}

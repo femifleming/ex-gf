@@ -28,6 +28,6 @@ mkdir -p "$PKGROOT/Library/Audio/Plug-Ins/VST3" "$PKGROOT/Library/Audio/Plug-Ins
 ditto "$STAGE/VST3" "$PKGROOT/Library/Audio/Plug-Ins/VST3"
 ditto "$STAGE/Components" "$PKGROOT/Library/Audio/Plug-Ins/Components"
 ditto "$STAGE/Applications" "$PKGROOT/Applications"
-pkgbuild --root "$PKGROOT" --identifier com.freakiepie.ex-gf --version "$VERSION" --install-location / "dist/$NAME.pkg"
+pkgbuild --root "$PKGROOT" --identifier com.ex-gf.ex-gf --version "$VERSION" --install-location / "dist/$NAME.pkg"
 rm -rf "$PKGROOT"
 shasum -a 256 "dist/$NAME.zip" "dist/$NAME.pkg"

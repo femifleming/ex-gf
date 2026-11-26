@@ -65,3 +65,9 @@ Every request typed while this was being designed and built with Claude Code, in
 > Check that all of the ex-gf bundle vets work correctly, they need to all load with default values, not random values, and no presets, but I want to be able to save a preset of the plugin in Ableton and have it remember the param positions when I load that preset. Right now the ex granulator is not working, test that these work
 
 > make sure all vsts work well. some vsts mono the sound as opposed to the vst3 that works well, just double check.
+
+## 2026-11-26 — the old project name removed
+
+> remove the old project name from everything on this computer and on github, it was an old name for something, i dont want it to show up next to plugins or anywhere on here or github, everything has its own name now, remove that title from things.
+
+(Each plug-in now lists under its own maker name in hosts; bundle IDs, LV2 URIs, preset/last-patch folders, docs and code follow. The hidden 4-letter manufacturer code is unchanged, so saved sessions still open.)
